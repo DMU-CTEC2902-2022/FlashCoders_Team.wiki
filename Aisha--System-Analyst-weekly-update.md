@@ -1,0 +1,1 @@
+So far i have created the User interface diagram where each if the screens are shown which what will be on each of the screens these have been laid out as a storyboard on what happens where the user clicks on each button or action. i have also helped out ion creating the use case diagram with the coordinator of the system where we have stated each actors of the system.
