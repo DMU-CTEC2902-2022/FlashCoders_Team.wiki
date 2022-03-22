@@ -4,9 +4,9 @@ The system the team and I are aiming to implement is a web application for Infor
 
 Team Roles:
 System Analysts:
-Aisha
+Aisha,
 Afseen 
 
 Developers:
-Dhruv
+Dhruv,
 Ishvone
