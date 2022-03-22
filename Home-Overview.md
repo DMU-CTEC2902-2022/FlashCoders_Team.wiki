@@ -6,7 +6,7 @@ The system the team and I are aiming to implement is a web application for Infor
 
 
 
-System Analysts:
+System Analysts/Coordinator:
 Aisha,
 Afseen 
 
