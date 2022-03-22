@@ -13,3 +13,20 @@ Afseen
 Developers:
 Dhruv,
 Ishvone.
+
+# Requirements 
+
+System Analysts:
+
+- Create diagrams : UI diagram, use case diagram, UML diagram
+- Produce test plans to ensure sufficient match with the system
+- Analyse, learn and examine code written by both developers and ensure it is clean and maintained throughout
+
+Developer:
+
+- Both developers will resolve issues
+- Pushing modifications back into repository 
+- Create classes using definitions learnt from OO principles
+- Ensure all code is clean and maintained throughout building the program 
+- Suitable user interface
+- Test methods adhere to all test plans
