@@ -4,6 +4,7 @@ Website/web application to be built for my college -display information about th
 
 **Overview**
 
+- Made the homepage
+
 I was having issues with GitHub and wasn't able to do much of the work. But in the future I will do more to help out.
 
-I did make the homepage and did the most that I could.
