@@ -8,5 +8,5 @@ Website/web application to be built for my college -display information about th
 
 - Was working alongside Dhruv to work on the project
 
-I was having issues with GitHub and wasn't able to do much of the work. But in the future I will do more to help out.
+I was having issues with GitHub and wasn't able to write on the wiki.
 
