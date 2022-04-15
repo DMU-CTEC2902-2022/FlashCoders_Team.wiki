@@ -15,4 +15,4 @@ Lists of Task:
 
 Weekly progress:
 So far, I have worked with system analyst and completed our documentation which includes use case diagram, use case description, test plan, website flow diagram, storyboards that contain structure and format of the website, ERD diagram, UML class diagram, list of issues related to the website as well as providing some future improvement. Each week as a team we have meeting on teams help with other with their issues and understand more about their role. Me and system analyst have met few hours within a week to complete the task together. 
-week 23, 24 and 25 I was creating the diagrams and helping my team member with any issues related with the code as well as organisation the website. I have also helped Aisha(system analyst) create the registration page as well as that found information for the website.
+Week 23, 24 and 25 I was creating the diagrams and helping my team member with any issues related with the code as well as organisation the website. I have also helped Aisha(system analyst) create the registration page as well as that found information for the website.
